@@ -223,6 +223,24 @@ The following examples are fully CLI-based and therefore do not have screenshots
 
 ---
 
+[![mainthread](src/mainthread/screenshot.png)](src/mainthread)
+
+[mainthread](src/mainthread)
+
+---
+
+[![mainthread2](src/mainthread2/screenshot.png)](src/mainthread2)
+
+[mainthread2](src/mainthread2)
+
+---
+
+[![mainthread3](src/mainthread3/screenshot.png)](src/mainthread3)
+
+[mainthread3](src/mainthread3)
+
+---
+
 [![mdoutliner](src/mdoutliner/screenshot.png)](src/mdoutliner)
 
 [mdoutliner](src/mdoutliner)
@@ -292,12 +310,6 @@ The following examples are fully CLI-based and therefore do not have screenshots
 [![qtermwidget](src/libraries/posix-restricted/qtermwidget/screenshot.png)](src/libraries/posix-restricted/qtermwidget)
 
 [qtermwidget](src/libraries/posix-restricted/qtermwidget)
-
----
-
-[![qtthreading](src/qtthreading/screenshot.png)](src/qtthreading)
-
-[qtthreading](src/qtthreading)
 
 ---
 
