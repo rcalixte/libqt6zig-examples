@@ -65,7 +65,7 @@ zig build -Dextra-paths="C:/Qt/6/llvm-mingw_64"
 or
 
 ```bash
-zig build -Dextra-paths={"/opt/qt6","/opt/lib/qt6"}
+zig build -Dextra-paths="/opt/qt6" -Dextra-paths="/opt/lib/qt6"
 ```
 
 For Windows hosts, there is an additional option to specify the Qt installation directory. This is only required if passing in an alternate extra library path meant to override the default Qt library path:
@@ -125,7 +125,7 @@ zig build --release=safe
 
 Several options are available to implement translations ranging from functions available in the main library to well-supported systems such as [GNU gettext](https://www.gnu.org/software/gettext/) to [Qt's internationalization options](https://doc.qt.io/qt-6/internationalization.html). Developers are free to use any of the available options or implement their own solution.
 
-The [lupdate](https://github.com/rcalixte/libqt6zig-examples/tree/master/src/lupdate) example application demonstrates how to use the `lupdate-zig` tool to generate translation files from the source code for use with Qt's translation system.  Refer to the main library's [Tools](https://github.com/rcalixte/libqt6zig#tools) section for more information.
+The [lupdate](https://github.com/rcalixte/libqt6zig-examples/tree/master/src/lupdate) example application demonstrates how to use the `lupdate-zig` tool to generate translation files from the source code for use with Qt's translation system. Refer to the main library's [Tools](https://github.com/rcalixte/libqt6zig#tools) section for more information.
 
 ### Q4. Do the applications built with this library support native styling or theming?
 
