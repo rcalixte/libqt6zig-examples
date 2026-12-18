@@ -4,8 +4,8 @@
     .fingerprint = 0xbea52862a32763df,
     .dependencies = .{
         .libqt6zig = .{
-            .url = "git+https://github.com/rcalixte/libqt6zig#c79516bbb8606a060e99072fb803e784e32fa7aa",
-            .hash = "libqt6zig-6.8.2-OSXtXCF64Bw_yVAbx5VY3ipr2Y1PtXeC25z4Lij5ec5E",
+            .url = "git+https://github.com/rcalixte/libqt6zig#f012adefec26de34cfac98d9c74144f2828fbd16",
+            .hash = "libqt6zig-6.8.2-OSXtXPcn4Rz5XIHUZIClLUa9riyDa2cJOl4rJA2On0eJ",
         },
     },
     .paths = .{
