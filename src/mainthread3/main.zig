@@ -84,8 +84,7 @@ fn onClicked(self: QPushButton) callconv(.c) void {
         self.setText("Start!");
     } else {
         worker.running = true;
-        worker.group.concurrent(worker.io, Worker.run, .{worker}) catch
-            @panic("Failed to concurrently run data_ptr.worker");
+        worker.group.async(worker.io, Worker.run, .{worker});
         self.setText("Stop!");
     }
 }
