@@ -60,13 +60,11 @@ pub fn main(init: std.process.Init) !void {
 
     _ = QApplication.exec();
 
-    defer {
-        if (voices.len > 0) {
-            for (voices) |voice|
-                voice.delete();
-            init.gpa.free(voices);
-        }
-    }
+    defer if (voices.len > 0) {
+        for (voices) |voice|
+            voice.delete();
+        init.gpa.free(voices);
+    };
 }
 
 fn onEngineSelected(self: QComboBox, index: i32) callconv(.c) void {
