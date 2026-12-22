@@ -22,13 +22,11 @@ pub fn main(init: std.process.Init) !void {
     widget.setMinimumSize2(300, 200);
 
     const vboxlayout = QVBoxLayout.new2();
-
     const lineedit = KLineEdit.new3();
     // Try different completion modes!
     lineedit.setCompletionMode(kcompletion_enums.CompletionMode.CompletionPopupAuto);
 
     const completion = KCompletion.new();
-    completion.setSoundsEnabled(false);
     lineedit.setCompletionObject(completion, true);
     lineedit.setAutoDeleteCompletionObject(true);
 
