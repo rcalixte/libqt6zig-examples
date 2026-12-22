@@ -308,7 +308,7 @@ const TetrixBoard = struct {
             qnamespace_enums.Key.Key_Down => {
                 if (global_board.cur_x == 0 or global_board.cur_x >= board_width - 1) return;
                 if (global_board.cur_piece.piece_shape == .line_shape and
-                    global_board.cur_x <= 1 or global_board.cur_x >= board_width - 2) return;
+                    (global_board.cur_x <= 1 or global_board.cur_x >= board_width - 2)) return;
 
                 global_board.cur_piece.rotatedRight();
                 _ = global_board.tryMove(
@@ -320,7 +320,7 @@ const TetrixBoard = struct {
             qnamespace_enums.Key.Key_Up => {
                 if (global_board.cur_x == 0 or global_board.cur_x >= board_width - 1) return;
                 if (global_board.cur_piece.piece_shape == .line_shape and
-                    global_board.cur_x <= 1 or global_board.cur_x >= board_width - 2) return;
+                    (global_board.cur_x <= 1 or global_board.cur_x >= board_width - 2)) return;
 
                 global_board.cur_piece.rotatedLeft();
                 _ = global_board.tryMove(
