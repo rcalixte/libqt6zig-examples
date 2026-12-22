@@ -15,14 +15,10 @@ pub fn main(init: std.process.Init) !void {
     const qapp: QApplication = .new(init.arena.allocator(), &argc, argv);
     defer qapp.delete();
 
-    var ok = rcc.init();
-    if (!ok)
+    if (!rcc.init())
         std.log.err("Resource initialization failed!", .{});
-    defer {
-        ok = rcc.deinit();
-        if (!ok)
-            std.log.err("Resource deinitialization failed!", .{});
-    }
+    defer if (!rcc.deinit())
+        std.log.err("Resource deinitialization failed!", .{});
 
     const widget = QWidget.new2();
     defer widget.delete();
